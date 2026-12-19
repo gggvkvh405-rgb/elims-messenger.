@@ -46,6 +46,12 @@ plugins {
     kotlin("plugin.atomicfu") version libs.versions.kotlin
 }
 
+// Keep the generated Compose resource package stable across the ByAzen rebrand; source imports
+// and downstream plugins still rely on the original generated namespace.
+compose.resources {
+    packageOfResClass = "spotube.composeapp.generated.resources"
+}
+
 val bundleId = "org.byazen.player"
 val version = "6.2.0"
 // Set to N to release <version>-beta.N (same app id, icons and name as stable); null for a plain stable release.

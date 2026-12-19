@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: ByAzen.Player
+PackageVersion: {{version}}
+PackageLocale: en-US
+Publisher: ByAzen
+PublisherUrl: https://github.com/gggvkvh405-rgb
+PublisherSupportUrl: https://github.com/gggvkvh405-rgb/elims-messenger./issues
+PrivacyUrl: https://github.com/gggvkvh405-rgb/elims-messenger./blob/main/PRIVACY_POLICY.md
+Author: ByAzen
+PackageName: ByAzen
+PackageUrl: https://github.com/gggvkvh405-rgb/elims-messenger.
+License: AGPL-3.0-or-later
+LicenseUrl: https://github.com/gggvkvh405-rgb/elims-messenger./blob/main/LICENSE
+Copyright: Copyright (c) 2022-2026 Kingkor Roy Tirtho and Spotube Contributors; ByAzen downstream rebrand
+ShortDescription: Open source, plugin powered music streaming client
+Description: |-
+  A cross-platform, extensible, open source music streaming platform. Bring your own music
+  metadata, playlists and audio sources with plugins made by the community or by yourself.
+Moniker: byazen
+Tags:
+- audio
+- music
+- music-player
+- streaming
+- lyrics
+- plugins
+{{#release.notes}}
+ReleaseNotes: |-
+{{#indent2}}{{release.notes}}{{/indent2}}
+{{/release.notes}}
+ReleaseNotesUrl: {{release.url}}
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0

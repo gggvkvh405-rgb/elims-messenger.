@@ -1,24 +1,17 @@
 <div align="center">
-  <img width="600" src="assets/branding/spotube_banner.png" alt="Spotube Logo">
+  <img width="600" src="assets/branding/byazen-banner.png" alt="ByAzen music player">
 
 A cross-platform extensible open-source music streaming platform.<br>
+ByAzen is a community-maintained rebrand of [Spotube](https://github.com/KRTirtho/spotube); original attribution and AGPL-3.0-or-later licensing are preserved.<br>
 Bring your own music metadata/playlist/audio-source with plugins created by community or by
 yourself. A small step towards the decentralized music streaming era!
 
-<a href="https://spotube.org"><img alt="Visit the website" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/website_vector.svg"></a>
-<a href="https://discord.gg/uJ94vxB6vg"><img alt="Discord Server" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/discord-plural_vector.svg"></a>
+<a href="https://github.com/gggvkvh405-rgb/elims-messenger."><img alt="ByAzen source code" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/documentation/website_vector.svg"></a>
+<a href="https://github.com/gggvkvh405-rgb/elims-messenger./issues"><img alt="Report an issue" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/social/github_vector.svg"></a>
 
-<a href="https://patreon.com/krtirtho"><img alt="Support me on Patron" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/donate/patreon-singular_vector.svg"></a>
-<a href="https://www.buymeacoffee.com/krtirtho"><img alt="Buy me a Coffee" height="56" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/donate/buymeacoffee-singular_vector.svg"></a>
-
-[![HackerNews](https://hackerbadge.vercel.app/api?id=39066136&type=dark)](https://news.ycombinator.com/item?id=39066136)
-
-<a href="https://opencollective.com/spotube"><img src="https://opencollective.com/spotube/donate/button.png?color=blue" alt="Donate to our Open Collective" height="45"></a>
+<a href="https://github.com/gggvkvh405-rgb/elims-messenger./releases"><img alt="ByAzen releases" height="45" src="https://img.shields.io/github/v/release/gggvkvh405-rgb/elims-messenger."></a>
 
 ---
-
-![Spotube Desktop](assets/feature-graphics/readme-hero.png)
-![Spotube Mobile](assets/feature-graphics/readme-mobile.png)
 
 ****</div>
 
@@ -37,21 +30,20 @@ yourself. A small step towards the decentralized music streaming era!
 
 ### ⬇️ Download
 
-Download Spotube from the Official Website: https://spotube.org
+Download ByAzen from the [GitHub Releases](https://github.com/gggvkvh405-rgb/elims-messenger./releases) page.
 
 ### 🔄 Nightly Builds
 
-Grab the latest nightly builds of
-Spotube [from the Offical Website](https://spotube.org/downloads/nightly).
+Grab the latest ByAzen nightly builds from [GitHub Actions](https://github.com/gggvkvh405-rgb/elims-messenger./actions/workflows/byazen-release-binary.yml).
 
 <details>
 <summary>
 <h3 style="display: inline;">🕳️ Building from source [Click to expand]</h3>
 </summary>
 <hr/>
-<a href="https://github.com/team-spotube/spotube/actions"><img alt="GitHub Workflow Status" src="https://img.shields.io/github/actions/workflow/status/KRTirtho/spotube/spotube-release-binary.yml?+label=Build%20Status"></a>
+<a href="https://github.com/gggvkvh405-rgb/elims-messenger./actions"><img alt="ByAzen build status" src="https://img.shields.io/github/actions/workflow/status/gggvkvh405-rgb/elims-messenger./byazen-release-binary.yml?label=Build%20Status"></a>
 
-Spotube is a Compose Multiplatform app.
+ByAzen is a Compose Multiplatform app maintained as a downstream rebrand of Spotube.
 
 ### 1. Prerequisites
 
@@ -61,7 +53,7 @@ Spotube is a Compose Multiplatform app.
 - **Android SDK**, only for Android builds.
 - **[ComposeNativeWebview](https://github.com/kdroidFilter/ComposeNativeWebview)**, which isn't on
   Maven Central yet. Clone it at the commit pinned as `COMPOSE_WEBVIEW_COMMIT` in [
-  `spotube-release-binary.yml`](.github/workflows/spotube-release-binary.yml) and run
+  `byazen-release-binary.yml`](.github/workflows/byazen-release-binary.yml) and run
   `./gradlew publishToMavenLocal` in it.
 - **Linux only: runtime libraries, including VLC.** Needed to run the app, including
   `:composeApp:run`:
@@ -117,7 +109,7 @@ Build and launch in one step
 ./gradlew :composeApp:runGraalvmNativeDistributable
 ```
 
-Keep the `spotube` binary next to the libraries it was built with; it loads them from its own
+Keep the `byazen` binary next to the libraries it was built with; it loads them from its own
 folder.
 
 **Installers** (each OS builds only its own):
@@ -186,7 +178,7 @@ Android picks the Rust profile from its build type.
 
 ### 6. Releases
 
-Run [`spotube-release-binary.yml`](.github/workflows/spotube-release-binary.yml) manually
+Run [`byazen-release-binary.yml`](.github/workflows/byazen-release-binary.yml) manually
 (`workflow_dispatch`) as `stable`, `beta` or `nightly`.
 
 - **Beta:** the stable build as a draft, tagged `v<version>-beta.N`. Set `betaNumber` in
@@ -219,7 +211,7 @@ Run [`spotube-release-binary.yml`](.github/workflows/spotube-release-binary.yml)
 **Plugins**
 - [Zipline](https://github.com/cashapp/zipline): runs the JS plugins
 
-## 👥 The Spotube team
+## 👥 Original Spotube contributors
 
 - [Kingkor Roy Tirtho](https://github.com/team-spotube) - The Founder, Maintainer and Lead Developer
 - [Owen Connor](https://github.com/owencz1998) - The Cool Discord Moderator
@@ -228,6 +220,6 @@ Run [`spotube-release-binary.yml`](.github/workflows/spotube-release-binary.yml)
 
 ## 💼 License
 
-Spotube is open source and licensed under the [AGPL-3.0-or-later](/LICENSE) License.
+ByAzen is a community-maintained rebrand of Spotube and remains licensed under [AGPL-3.0-or-later](/LICENSE). Copyright and authorship notices for the original Spotube contributors are preserved.
 
-<div align="center"><h4>© Copyright Spotube 2026</h4></div>
+<div align="center"><h4>ByAzen community rebrand · 2026</h4></div>

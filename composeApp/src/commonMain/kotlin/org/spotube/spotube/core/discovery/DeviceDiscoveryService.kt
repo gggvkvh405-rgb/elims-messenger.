@@ -63,7 +63,7 @@ internal fun pickReachableHost(addresses: List<String>, fallbackHost: String): S
 
 class DeviceDiscoveryService {
     companion object {
-        const val SERVICE_TYPE = "_spotube-ctrl._tcp"
+        const val SERVICE_TYPE = "_byazen-ctrl._tcp"
         const val TXT_DEVICE_ID = "deviceId"
     }
 

@@ -85,7 +85,7 @@ class PlaybackService : MediaLibraryService(), KoinComponent {
                 .setChannelId(CHANNEL_ID)
                 .setNotificationId(NOTIFICATION_ID)
                 .build()
-                .apply { setSmallIcon(R.drawable.ic_stat_spotube) }
+                .apply { setSmallIcon(R.drawable.ic_stat_byazen) }
         )
 
         val sessionActivity = PendingIntent.getActivity(
@@ -100,8 +100,8 @@ class PlaybackService : MediaLibraryService(), KoinComponent {
         // Short-lived placeholder until Media3 posts the playback notification. No localized text:
         // loading it here would block the main thread (see createNotificationChannel).
         val notification = NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("Spotube")
-            .setSmallIcon(R.drawable.ic_stat_spotube)
+            .setContentTitle("ByAzen")
+            .setSmallIcon(R.drawable.ic_stat_byazen)
             .setContentIntent(sessionActivity)
             .setOngoing(true)
             .build()
@@ -146,7 +146,7 @@ class PlaybackService : MediaLibraryService(), KoinComponent {
                 setShowBadge(false)
             }
 
-        manager.createNotificationChannel(channel("Spotube"))
+        manager.createNotificationChannel(channel("ByAzen"))
         serviceScope.launch {
             // Re-creating a channel with the same ID updates its name and description.
             manager.createNotificationChannel(

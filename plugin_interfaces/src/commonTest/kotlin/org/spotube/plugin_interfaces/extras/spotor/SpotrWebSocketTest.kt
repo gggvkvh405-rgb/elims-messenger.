@@ -137,7 +137,7 @@ class SpotrWebSocketTest {
             defaultUrl = "https://api.example.com"
             defaultHeaders {
                 set("Authorization", "Bearer default-token")
-                set("X-App", "Spotube")
+                set("X-App", "ByAzen")
             }
             serializer = JsonContentSerializer()
         }

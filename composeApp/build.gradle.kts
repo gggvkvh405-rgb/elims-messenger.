@@ -46,7 +46,7 @@ plugins {
     kotlin("plugin.atomicfu") version libs.versions.kotlin
 }
 
-val bundleId = "org.spotube.spotube"
+val bundleId = "org.byazen.player"
 val version = "6.2.0"
 // Set to N to release <version>-beta.N (same app id, icons and name as stable); null for a plain stable release.
 // Installer metadata (packageVersion) must stay numeric, so it keeps using plain `version`.
@@ -81,9 +81,9 @@ val isProductionBuild = providers.gradleProperty("production").map { it.toBoolea
         }
     }
 )
-val targetName = "Spotube"
-val homePageUrl = "https://spotube.org"
-val repositoryUrl = "https://github.com/team-spotube/spotube"
+val targetName = "ByAzen"
+val homePageUrl = "https://github.com/gggvkvh405-rgb/elims-messenger."
+val repositoryUrl = "https://github.com/gggvkvh405-rgb/elims-messenger."
 val appVersionName = if (betaNumber != null) "$version-beta.$betaNumber" else version
 val appBuildNumber = if (isNightly) nightlyBuildNumber else buildNumber
 val appRepositoryUrl = repositoryUrl
@@ -115,11 +115,11 @@ listOf("linux", "aur", "flatpak", "winget", "chocolatey", "homebrew").forEach { 
         repositoryUrl.set(appRepositoryUrl)
         artifactNames.set(
             mapOf(
-                "linuxX86_64" to "spotube-linux-$packagingVersion-x86_64.tar.xz",
-                "linuxAarch64" to "spotube-linux-$packagingVersion-aarch64.tar.xz",
-                "windowsX64" to "Spotube-windows-x86_64-setup.exe",
-                "macosArm64" to "Spotube-macos-apple-silicon.dmg",
-                "macosX64" to "Spotube-macos-intel.dmg",
+                "linuxX86_64" to "byazen-linux-$packagingVersion-x86_64.tar.xz",
+                "linuxAarch64" to "byazen-linux-$packagingVersion-aarch64.tar.xz",
+                "windowsX64" to "ByAzen-windows-x86_64-setup.exe",
+                "macosArm64" to "ByAzen-macos-apple-silicon.dmg",
+                "macosX64" to "ByAzen-macos-intel.dmg",
             )
         )
         artifactsDir.set(packagingArtifactsDir)
@@ -470,7 +470,7 @@ nucleus.application {
         packageName = bundleId
         // User-facing name (.app bundle, DMG productName, Launchpad/Dock); packageName above is the reverse-DNS id.
         // The GraalVM DMG task reads only appName ?: packageName, not macOS.packageName
-        appName = if (isNightly) "Spotube Nightly" else "Spotube"
+        appName = if (isNightly) "ByAzen Nightly" else "ByAzen"
         packageVersion = version
         licenseFile = project.file("../LICENSE")
 
@@ -494,7 +494,7 @@ nucleus.application {
         linux {
             iconFile.set(project.file("$desktopIconDir/icon.png"))
             modules("jdk.security.auth")
-            debMaintainer = "Team Spotube <team.spotube@proton.me>"
+            debMaintainer = "ByAzen contributors"
             rpmLicenseType = "AGPL-3.0-or-later"
             // deb/rpm use the distro's shared libraries (only the AppImage bundles VLC). VLC is not
             // bundled on Linux otherwise, the webview needs WebKitGTK 4.1, and the window/tray/MPRIS
@@ -563,7 +563,7 @@ nucleus.application {
     // lives in `graalvm/` and is (re)collected by exercising the app under `runWithNativeAgent`.
     graalvm {
         isEnabled = true
-        imageName = "spotube"
+        imageName = "byazen"
         nativeImageConfigBaseDir.set(project.layout.projectDirectory.dir("graalvm"))
         // ProGuard is not used for native images; -Os is the size equivalent
         optimization = NativeImageOptimization.SIZE

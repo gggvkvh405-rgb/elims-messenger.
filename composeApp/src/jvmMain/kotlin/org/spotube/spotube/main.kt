@@ -34,7 +34,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.rememberWindowState
 import org.jetbrains.compose.resources.painterResource
 import spotube.composeapp.generated.resources.Res
-import spotube.composeapp.generated.resources.spotube_logo
+import spotube.composeapp.generated.resources.byazen_logo
 import dev.nucleusframework.application.DecoratedWindow
 import dev.nucleusframework.application.nucleusApplication
 import dev.nucleusframework.graalvm.GraalVmInitializer
@@ -147,7 +147,7 @@ fun main(args: Array<String>) {
     // this again, harmlessly). Without it the bundled VLC is skipped for the system one.
     GraalVmInitializer.initialize()
     AppImageEnvironment.apply()
-    FileKit.init(appId = "org.spotube.spotube")
+    FileKit.init(appId = "org.byazen.player")
     val initApp = {
         initKoin()
         NewPipeDownloader.init(KoinPathsProvider.paths)
@@ -228,8 +228,8 @@ fun main(args: Array<String>) {
                     exitApplication()
                 }
             },
-            title = "Spotube",
-            icon = painterResource(Res.drawable.spotube_logo),
+            title = "ByAzen",
+            icon = painterResource(Res.drawable.byazen_logo),
             visible = isWindowVisible
         ) {
             CompositionLocalProvider(
